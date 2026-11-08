@@ -1,28 +1,61 @@
-import { Inter } from "next/font/google";
+import { Plus_Jakarta_Sans, Outfit, Cormorant_Garamond, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { Providers } from "@/components/providers";
 import Navbar from "@/components/Navbar";
+import { Toaster } from "@/components/ui/toaster";
 
-const inter = Inter({ subsets: ["latin"] });
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-sans",
+  display: "swap",
+});
+
+const outfit = Outfit({
+  subsets: ["latin"],
+  variable: "--font-display",
+  display: "swap",
+});
+
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
+  display: "swap",
+});
+
+const jetbrains = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-mono",
+  display: "swap",
+});
 
 export const metadata = {
-  title: "Yassino",
-  icons: { icon: "/pp1.png" },
+  title: "Yassine Louati — AI & Data Science Engineer | Portfolio",
+  description:
+    "Explore the portfolio of Yassine Louati (Yassino) — Data Science & AI Engineer, Full-Stack Developer, and Problem Solver.",
+  icons: { icon: "/ppp.png" },
   openGraph: {
-    title: "Yassino",
-    images: ["/pp1.png"],
-    description:"Explore my projects, skills, and experience.", // Ensure this image is in the public folder
-    keywords:"yassine,yassino,louati,yassine louati,yessine,loueti,Data, Science,Web,Dev,Portfolio,AI,UML, diagram, generator, class diagram, sequence diagram, use case diagram, software design, modeling",
+    title: "Yassine Louati — AI & Data Science Engineer",
+    images: ["/ppp.png"],
+    description: "Explore my projects, skills, certifications, and experience.",
+    keywords:
+      "yassine,yassino,louati,yassine louati,yessine,loueti,Data,Science,Web,Dev,Portfolio,AI,UML,diagram,generator,class diagram,sequence diagram,use case diagram,software design,modeling",
   },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.className} bg-[#0a192f] text-[#8892b0] min-h-screen flex flex-col`}>
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${jakarta.variable} ${outfit.variable} ${cormorant.variable} ${jetbrains.variable} dark`}
+    >
+      <body className="font-sans bg-[#07070a] text-[#f3f1ed] min-h-screen flex flex-col relative selection:bg-[#e5c185]/30 selection:text-[#f5dfb8]">
         <Providers>
           <Navbar />
-          <main className="flex-grow">{children}</main>
+          <main className="flex-grow relative z-10">{children}</main>
+          <Toaster />
         </Providers>
       </body>
     </html>
