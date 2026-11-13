@@ -26,6 +26,12 @@ const certifications: Certification[] = [
     url: "https://www.credly.com/badges/2251bf51-9b48-4266-9e91-3a41a3fb959e/public_url",
   },
   {
+    title: "Professional Scrum Master I",
+    issuer: "Scrum.org",
+    image: "/psm.jfif",
+    url: "https://www.credly.com/badges/4cb32abe-7fb0-42c5-ab76-cc8880c36a9e/public_url",
+  },
+  {
     title: "Agile Project Management From HP",
     issuer: "HP LIFE",
     image: "/hp.jfif",

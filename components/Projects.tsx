@@ -45,6 +45,7 @@ const projectsData: Project[] = [
     category: "Tools & Mobile",
     tags: ["Next.js", "Web Development", "UML", "Diagram", "Generator"],
     githubLink: "https://github.com/Yassino14/umlbeast.git",
+    websiteLink: "https://yassino14.github.io/umlbeast/",
 
   },
   {
@@ -76,6 +77,7 @@ const projectsData: Project[] = [
       "Advisor",
     ],
     githubLink: "https://github.com/Yassino14/nerdvana",
+    websiteLink: "https://yassino14.github.io/Nerdvana/",
 
   },
   {
@@ -96,6 +98,7 @@ const projectsData: Project[] = [
       "assistant",
     ],
     githubLink: "https://github.com/Yassino14/Islamy",
+    websiteLink: "https://yassino14.github.io/Islamy-Chatbot/",
 
   },
   {
@@ -117,6 +120,7 @@ const projectsData: Project[] = [
       "contrast",
     ],
     githubLink: "https://github.com/Yassino14/photool",
+    websiteLink: "https://yassino14.github.io/Photool/",
 
   },
   {
@@ -127,6 +131,7 @@ const projectsData: Project[] = [
     category: "Web & Full-Stack",
     tags: ["MERN", "MongoDB", "React", "Node.js"],
     githubLink: "https://github.com/Yassino14/projet_mern.git",
+    websiteLink: "https://yassino14.github.io/projet_mern/",
   },
   {
     title: "Sa77a - Sleep & Hydration Tracker (Android)",
@@ -327,8 +332,8 @@ export default function Projects() {
                 type="button"
                 onClick={() => setActiveCategory(cat)}
                 className={`px-4 py-2 rounded-full text-xs font-mono transition-all duration-300 ${isSelected
-                    ? "bg-[#e5c185] text-[#07070a] font-semibold shadow-[0_0_20px_rgba(229,193,133,0.35)]"
-                    : "bg-white/[0.04] text-white/65 border border-white/10 hover:text-white hover:border-white/25"
+                  ? "bg-[#e5c185] text-[#07070a] font-semibold shadow-[0_0_20px_rgba(229,193,133,0.35)]"
+                  : "bg-white/[0.04] text-white/65 border border-white/10 hover:text-white hover:border-white/25"
                   }`}
               >
                 {cat}
