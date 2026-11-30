@@ -138,7 +138,7 @@ export default function Hero() {
               </div>
               <div>
                 <p className="font-display text-2xl md:text-3xl font-bold text-white">
-                  7<span className="text-[#e5c185]">+</span>
+                  10<span className="text-[#e5c185]">+</span>
                 </p>
                 <p className="text-xs text-white/50 font-mono uppercase tracking-wider mt-1">
                   Certifications

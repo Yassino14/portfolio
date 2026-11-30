@@ -10,6 +10,7 @@ type Certification = {
   issuer: string
   image: string
   url?: string
+  fit?: "cover" | "contain"
 }
 
 const certifications: Certification[] = [
@@ -30,6 +31,18 @@ const certifications: Certification[] = [
     issuer: "Scrum.org",
     image: "/psm.jfif",
     url: "https://www.credly.com/badges/4cb32abe-7fb0-42c5-ab76-cc8880c36a9e/public_url",
+  },
+  {
+    title: "Professional Scrum Master II (PSM II)",
+    issuer: "Scrum.org",
+    image: "/psm2.png",
+    fit: "contain",
+  },
+  {
+    title: "Professional Scrum Master – AI Essentials (PSM-AIE)",
+    issuer: "Scrum.org",
+    image: "/psm-ai.png",
+    fit: "contain",
   },
   {
     title: "Agile Project Management From HP",
@@ -97,7 +110,7 @@ export default function Certifications() {
           </motion.p>
         </div>
 
-        {/* 3-Column Chic Grid for 6 Certifications */}
+        {/* 3-Column Chic Grid for Certifications */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
           {certifications.map((cert, i) => (
             <motion.div
@@ -119,6 +132,7 @@ export default function Certifications() {
                   badge="Certified"
                   accentIndex={i}
                   className="w-full h-full group-hover:scale-105 transition-transform duration-700"
+                  imgClassName={cert.fit === "contain" ? "object-contain p-5" : "object-cover"}
                 />
 
                 {/* Hover Overlay Pill */}
@@ -150,7 +164,7 @@ export default function Certifications() {
                       {cert.issuer}
                     </span>
                     <span className="font-mono text-xs text-white/25">
-                      0{i + 1}
+                      {String(i + 1).padStart(2, "0")}
                     </span>
                   </div>
 
