@@ -45,6 +45,13 @@ const certifications: Certification[] = [
     fit: "contain",
   },
   {
+    title: "Professional Scrum Product Owner I (PSPO I)",
+    issuer: "Scrum.org",
+    image: "/pspo1.png",
+    url: "https://www.scrum.org/certificates/1370429",
+    fit: "contain",
+  },
+  {
     title: "Agile Project Management From HP",
     issuer: "HP LIFE",
     image: "/hp.jfif",
